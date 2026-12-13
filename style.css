@@ -1011,3 +1011,19 @@ section.wrap>.sub{max-width:760px}
   .phead h1{font-size:clamp(1.8rem,7.5vw,2.2rem)}
   .phead p{font-size:.94rem}
 }
+
+/* Portfolio campaigns table: stacked cards on small screens so each number keeps its label */
+@media (max-width:640px){
+  .tablebox{overflow:visible;background:transparent;border:0;border-radius:0;box-shadow:none}
+  .tablebox table{display:block;min-width:0;font-size:.95rem}
+  .tablebox thead{display:none}
+  .tablebox tbody{display:block}
+  .tablebox tbody tr{display:block;margin:0 0 12px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 7px 24px rgba(16,43,82,.05)}
+  .tablebox tbody tr:hover{background:var(--surface)}
+  .tablebox td{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:7px 0;border:0;white-space:normal;text-align:start;font-weight:800}
+  .tablebox td:first-child{display:block;padding:0 0 10px;margin:0 0 6px;border-bottom:1px solid var(--line);font-size:1.06rem;font-weight:900}
+  .tablebox td[data-label]::before{content:attr(data-label);color:var(--muted);font-size:.78rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap}
+  .tablebox td.cost{display:block}
+  .tablebox td.cost::before{display:block;margin-bottom:2px}
+  .tablebox td:last-child{padding-bottom:0}
+}
